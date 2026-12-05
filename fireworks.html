@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fireworks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300;400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="fireworks fw">
+  <canvas id="fx"></canvas>
+  <div id="glow"></div>
+  <nav id="nav"></nav>
+
+  <main class="page">
+    <span class="badge">&#127878; Fireworks show</span>
+    <h2>Tap anywhere to launch a firework</h2>
+    <p class="lead">One tap, one firework. Launched so far: <b id="count">0</b></p>
+    <div class="row">
+      <button class="btn" id="finale">Grand finale</button>
+      <a class="btn ghost" href="surprise.html" data-go>Final surprise</a>
+    </div>
+  </main>
+  <canvas id="sky"></canvas>
+
+  <script src="assets/js/vendor/motion.js"></script>
+  
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/motion-fx.js"></script>
+  <script src="assets/js/fireworks.js"></script>
+</body>
+</html>

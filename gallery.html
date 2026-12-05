@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Private Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300;400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="gallery">
+  <canvas id="fx"></canvas>
+  <div id="glow"></div>
+  <nav id="nav"></nav>
+
+  <main class="page" id="lock">
+    <form class="glass lockcard" id="lockForm" autocomplete="off">
+      <div class="lockicon" id="lockIcon"></div>
+      <h2>Our Private Memories</h2>
+      <p>Just for you, <span data-name></span>. Enter the 4-digit password.</p>
+      <input id="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="••••" aria-label="Password">
+      <p id="err" class="err" role="alert"></p>
+      <button class="btn" type="submit">Unlock</button>
+    </form>
+  </main>
+
+  <main class="page top" id="gal" hidden>
+    <h2>Our Memories</h2>
+    <p class="lead">Tap any little polaroid to open it. Tap the heart to love it!</p>
+    <div class="wall" id="grid"></div>
+  </main>
+
+  <div class="lb" id="lb" hidden>
+    <button class="lb-x" id="lbX" aria-label="Close">&times;</button>
+    <button class="lb-n prev" id="lbP" aria-label="Previous">&#8249;</button>
+    <figure id="lbFig"><i class="tape"></i><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-n next" id="lbN" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="assets/js/vendor/motion.js"></script>
+  
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/motion-fx.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

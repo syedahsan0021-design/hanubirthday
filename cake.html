@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Birthday Cake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300;400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="cake">
+  <canvas id="fx"></canvas>
+  <div id="glow"></div>
+  <nav id="nav"></nav>
+
+  <main class="page">
+    <h2>Make a wish...</h2>
+    <p class="lead">Then blow out the candles. (Cake ko tap karke dekho, hehe)</p>
+    <div id="stage"></div>
+    <p id="hint" class="hint"></p>
+    <div class="row">
+      <button class="btn" id="mic">Blow into the microphone</button>
+      <button class="btn ghost" id="blow">Blow candles</button>
+    </div>
+
+    <section id="wish" class="glass wish">
+      <h2>Happy Birthday, <span data-name></span>!</h2>
+      <p>May every wish you made come true, and may your smile keep lighting up every room.</p>
+      <p class="secret">Your secret code for the memory gallery is 0304.</p>
+      <a class="btn" href="gallery.html" data-go>See our memories</a>
+    </section>
+  </main>
+
+  <script src="assets/js/vendor/motion.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/motion-fx.js"></script>
+  <script src="assets/js/cake.js"></script>
+</body>
+</html>
