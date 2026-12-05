@@ -136,7 +136,7 @@ document.addEventListener("DOMContentLoaded", () => {
    Starts on the first tap/click (browsers block autoplay), keeps its place
    when you move between pages, and has a floating on/off button. */
 (() => {
-  const SRC = ""song.m4a";
+  const SRC = "song.m4a";
   const store = {
     get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
     set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} }
