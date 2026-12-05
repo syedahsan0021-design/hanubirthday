@@ -191,6 +191,18 @@ nav a.on, nav a:hover { background: var(--gold); color: var(--ink); }
   *, *::before, *::after { animation-duration: 0.01s !important; transition-duration: 0.01s !important; }
 }
 
+/* ===== Nav fix for live/mobile: keep nav at the TOP, never under the music button ===== */
+nav { z-index: 60; }
+@media (max-width: 700px) {
+  nav {
+    top: calc(0.6rem + env(safe-area-inset-top, 0px)); bottom: auto;
+    max-width: 94vw; overflow-x: auto; scrollbar-width: none;
+  }
+  nav::-webkit-scrollbar { display: none; }
+  nav a { flex: 0 0 auto; white-space: nowrap; }
+  .page { padding-top: 5.5rem; }
+  #music { bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); }
+}
 /* =====================================================
    THEME UPGRADE: aurora night sky, Cinzel + Jakarta type
    ===================================================== */
